@@ -38,7 +38,7 @@ The Arduino source code is available in `sketch.ino`.
 This project was implemented and tested using the Wokwi online simulator.
 
 **Wokwi Simulation Link:**  
-(https://wokwi.com/projects/484111343034897409)
+https://wokwi.com/projects/484111343034897409
 
 ### Testing Results
 
